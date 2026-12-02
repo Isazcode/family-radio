@@ -23,6 +23,7 @@ Ranges are estimates. Terrain, buildings, antenna and power change real-world ra
 | South Florida | UV-9G (GMRS) | [UV-9G_GMRS_117ch.csv](files/UV-9G_GMRS_117ch.csv) | 117 |
 | Jacksonville | UV-5R and other 128-channel radios | [Jacksonville_UV-5R_108ch.csv](files/Jacksonville_UV-5R_108ch.csv) | 108 |
 | Jacksonville | UV-17R and other large-memory radios | [Jacksonville_Full_754ch.csv](files/Jacksonville_Full_754ch.csv) | 754 |
+| All Florida | UV-98 Plus / Radtel RT-880G (RT-880 software, not CHIRP) | [UV98_Florida_Channels.csv](files/UV98_Florida_Channels.csv) · [Setup guide](files/UV98_Setup_Guide.pdf) | 734 |
 
 The model name is on the label under the radio's battery.
 
@@ -34,6 +35,16 @@ The model name is on the label under the radio's battery.
 4. In CHIRP, choose **Radio → Download from Radio**, then **File → Save As** to keep a backup of what was on the radio.
 5. On the **Memories** tab, press **Ctrl+A**, then **Delete**, to clear the old channels.
 6. Choose **File → Import**, pick the CSV file, then **Radio → Upload to Radio**.
+
+## UV-98 Plus (Radtel RT-880G)
+
+CHIRP doesn't support this radio. Use Radtel's RT-880 programming software from <https://www.radtels.com/pages/software-download> (the RT-880 and RT-880G share it).
+
+1. **Read** the radio, then **Save** a backup.
+2. Channel tab → **Import CSV** → `UV98_Florida_Channels.csv`.
+3. Set the other tabs from the [setup guide](files/UV98_Setup_Guide.pdf), then **Write**.
+
+The UV-98 file uses its own channel numbers: ch 1 FAM 2M, ch 3 N4RQY, ch 4 W4MOT, ch 5 W4AB (statewide link). Listen-only services (aviation, marine, NOAA, CB, public-safety interop) are set to receive only.
 
 ## Family channels
 

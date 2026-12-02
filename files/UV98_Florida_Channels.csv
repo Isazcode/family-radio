@@ -1,0 +1,1025 @@
+Channel Number,Rx Frequency,Tx Frequency,Channel Type,Power,Scan Add,Channel Name,TG List,Contact,DMR Enrcypt,DMR Mode,Timeslot,Colour Code,DMR Politely TX,DMR TOT,Promiscuos Mode,Channel ID,ID Select,RX TONE,TX TONE,Bandwidth (kHz),Busy Lock,ANA TOT,Tail Tone,Scrambler,DCS Type,ANA Mute Code 1,ANA Mute Code 2,ANA Mute Code 3,AM_FM RX,RX_TX Limit
+1,146.55000,146.55000,Analogue,High,Add,FAM 2M,,,,,,,,,,,,100.0,100.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+2,446.10000,446.10000,Analogue,High,Add,FAM 70,,,,,,,,,,,,100.0,100.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+3,147.21000,147.81000,Analogue,High,Add,N4RQY,,,,,,,,,,,,None,131.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+4,146.79000,146.19000,Analogue,High,Add,W4MOT,,,,,,,,,,,,None,88.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+5,442.85000,447.85000,Analogue,High,Add,W4AB SAR,,,,,,,,,,,,None,110.9,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+6,442.82500,447.82500,Analogue,High,Add,N0LO SAR,,,,,,,,,,,,None,110.9,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+7,146.65500,146.05500,Analogue,High,Add,N4RQY CS,,,,,,,,,,,,None,131.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+8,146.52000,146.52000,Analogue,High,Add,CALL 2M,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+9,446.00000,446.00000,Analogue,High,Add,CALL 70,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+10,146.56500,146.56500,Analogue,High,Add,FAM2M-B,,,,,,,,,,,,100.0,100.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+11,147.55500,147.55500,Analogue,High,Add,FAM2M-C,,,,,,,,,,,,100.0,100.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+12,446.50000,446.50000,Analogue,High,Add,FAM70-B,,,,,,,,,,,,100.0,100.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+13,162.55000,162.55000,Analogue,High,Add,NOAA MIA,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R
+14,119.30000,119.30000,Analogue,High,Add,FLL TWR,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+15,147.33000,147.93000,Analogue,High,Add,K4FK,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+16,146.73000,146.13000,Analogue,High,Add,N4THW,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+17,146.64000,146.04000,Analogue,High,Add,W6BXQ,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+18,146.61000,146.01000,Analogue,High,Add,W4BUG,,,,,,,,,,,,None,110.9,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+19,145.34000,144.74000,Analogue,High,Add,W4BUG,,,,,,,,,,,,None,110.9,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+20,147.03000,147.63000,Analogue,High,Add,W4RCC,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+21,147.18000,147.78000,Analogue,High,Add,WF2C,,,,,,,,,,,,None,91.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+22,145.11000,144.51000,Analogue,High,Add,WR4AYC,,,,,,,,,,,,None,110.9,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+23,145.27000,144.67000,Analogue,High,Add,WR4AYC,,,,,,,,,,,,None,110.9,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+24,443.67500,448.67500,Analogue,High,Add,N4RQY,,,,,,,,,,,,None,131.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+25,441.90000,446.90000,Analogue,High,Add,KD6YTS,,,,,,,,,,,,None,107.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+26,444.02500,449.02500,Analogue,High,Add,KA4EPS,,,,,,,,,,,,None,107.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+27,441.80000,446.80000,Analogue,High,Add,KM4HJJ,,,,,,,,,,,,None,110.9,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+28,442.20000,447.20000,Analogue,High,Add,W4BUG,,,,,,,,,,,,None,110.9,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+29,442.50000,447.50000,Analogue,High,Add,W4BUG,,,,,,,,,,,,None,110.9,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+30,442.40000,447.40000,Analogue,High,Add,W4MOT,,,,,,,,,,,,None,131.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+31,442.57500,447.57500,Analogue,High,Add,W4RCC,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+32,443.62500,448.62500,Analogue,High,Add,W2GGI,,,,,,,,,,,,None,110.9,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+33,444.15000,449.15000,Analogue,High,Add,WF2C,,,,,,,,,,,,None,88.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+34,444.42500,449.42500,Analogue,High,Add,N4ZUW,,,,,,,,,,,,None,110.9,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+35,440.50000,445.50000,Analogue,High,Add,KQ4UPK,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+36,442.80000,447.80000,Analogue,High,Add,NOCALL,,,,,,,,,,,,None,110.9,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+37,145.18000,144.58000,Analogue,High,Add,K4PAL,,,,,,,,,,,,None,97.4,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+38,145.19000,144.59000,Analogue,High,Add,KB4EC,,,,,,,,,,,,None,123.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+39,145.28000,144.68000,Analogue,High,Add,KB4AIL,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+40,145.33000,144.73000,Analogue,High,Add,KB4AIL,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+41,145.45000,144.85000,Analogue,High,Add,KI4BCO,,,,,,,,,,,,None,110.9,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+42,146.70000,146.10000,Analogue,High,Add,KC2CWC,,,,,,,,,,,,None,156.7,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+43,146.83500,146.23500,Analogue,High,Add,KF4ACN,,,,,,,,,,,,None,94.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+44,146.85000,146.25000,Analogue,High,Add,KN4HYG,,,,,,,,,,,,None,156.7,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+45,146.86500,146.26500,Analogue,High,Add,W4CRL,,,,,,,,,,,,None,94.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+46,146.92500,146.32500,Analogue,High,Add,KF4ACN,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+47,146.97000,146.37000,Analogue,High,Add,KN4HYG,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+48,147.09000,147.69000,Analogue,High,Add,W4ILQ,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+49,147.13500,147.73500,Analogue,High,Add,KC4MND,,,,,,,,,,,,None,127.3,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+50,147.15000,147.75000,Analogue,High,Add,K4AG,,,,,,,,,,,,None,94.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+51,147.30000,147.90000,Analogue,High,Add,KF4LZA,,,,,,,,,,,,None,110.9,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+52,147.00000,146.40000,Analogue,High,Add,W4NVU,,,,,,,,,,,,None,94.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+53,442.02500,447.02500,Analogue,High,Add,KK4GLE,,,,,,,,,,,,None,100.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+54,442.15000,447.15000,Analogue,High,Add,K4AG,,,,,,,,,,,,None,94.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+55,442.32500,447.32500,Analogue,High,Add,KI4IJQ,,,,,,,,,,,,None,156.7,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+56,442.35000,447.35000,Analogue,High,Add,KF4ACN,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+57,442.37500,447.37500,Analogue,High,Add,N2GKG,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+58,442.52500,447.52500,Analogue,High,Add,KR4DQ,,,,,,,,,,,,None,88.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+59,442.65000,447.65000,Analogue,High,Add,KB4ELI,,,,,,,,,,,,None,94.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+60,442.95000,447.95000,Analogue,High,Add,N4LJQ,,,,,,,,,,,,None,127.3,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+61,443.15000,448.15000,Analogue,High,Add,WB4DT,,,,,,,,,,,,None,94.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+62,443.21250,448.21250,Analogue,High,Add,K4PAL,,,,,,,,,,,,None,114.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+63,443.22500,448.22500,Analogue,High,Add,KD4BBM,,,,,,,,,,,,None,94.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+64,443.30000,448.30000,Analogue,High,Add,KN4HYG,,,,,,,,,,,,None,94.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+65,443.32500,448.32500,Analogue,High,Add,KB4EC,,,,,,,,,,,,None,123.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+66,443.42500,448.42500,Analogue,High,Add,WD4EHU,,,,,,,,,,,,None,94.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+67,443.60000,448.60000,Analogue,High,Add,N4LJQ,,,,,,,,,,,,None,127.3,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+68,443.77500,448.77500,Analogue,High,Add,W4CRL,,,,,,,,,,,,None,156.7,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+69,444.20000,449.20000,Analogue,High,Add,KA4HLO,,,,,,,,,,,,None,94.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+70,444.27500,449.27500,Analogue,High,Add,K4PCS,,,,,,,,,,,,None,94.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+71,444.37500,449.37500,Analogue,High,Add,KC4MNE,,,,,,,,,,,,None,94.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+72,444.40000,449.40000,Analogue,High,Add,WB4DT,,,,,,,,,,,,None,94.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+73,444.60000,449.60000,Analogue,High,Add,K4AG,,,,,,,,,,,,None,94.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+74,444.97500,449.97500,Analogue,High,Add,KF4LZA,,,,,,,,,,,,None,110.9,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+75,442.05000,447.05000,Analogue,High,Add,FLCITY,,,,,,,,,,,,None,114.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+76,442.10000,447.10000,Analogue,High,Add,MIA 442,,,,,,,,,,,,None,88.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+77,443.02500,448.02500,Analogue,High,Add,KB4EC,,,,,,,,,,,,None,123.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+78,443.55000,448.55000,Analogue,High,Add,KG4TRV,,,,,,,,,,,,None,146.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+79,443.90000,448.90000,Analogue,High,Add,KB4EC,,,,,,,,,,,,None,123.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+80,444.22500,449.22500,Analogue,High,Add,KE4YUW,,,,,,,,,,,,None,67.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+81,444.32500,449.32500,Analogue,High,Add,KI4ZYV,,,,,,,,,,,,None,156.7,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+82,444.52500,449.52500,Analogue,High,Add,KD4IMM,,,,,,,,,,,,None,114.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+83,444.62500,449.62500,Analogue,High,Add,KJ4OBN,,,,,,,,,,,,None,97.4,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+84,145.29000,144.69000,Analogue,High,Add,N4BRF,,,,,,,,,,,,None,110.9,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+85,146.82000,146.22000,Analogue,High,Add,W4BUG,,,,,,,,,,,,None,110.9,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+86,147.39000,147.99000,Analogue,High,Add,N4KVL,,,,,,,,,,,,None,110.9,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+87,147.22500,147.82500,Analogue,High,Add,NR4P,,,,,,,,,,,,None,107.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+88,147.04500,147.64500,Analogue,High,Add,WV4I,,,,,,,,,,,,None,110.9,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+89,147.28500,147.88500,Analogue,High,Add,K4WRC,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+90,147.07500,147.67500,Analogue,High,Add,AG4BV,,,,,,,,,,,,None,110.9,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+91,146.67000,146.07000,Analogue,High,Add,WR4AKX,,,,,,,,,,,,None,110.9,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+92,146.71500,146.11500,Analogue,High,Add,W4JUP,,,,,,,,,,,,None,110.9,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+93,147.31500,147.91500,Analogue,High,Add,N4KVL,,,,,,,,,,,,None,110.9,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+94,146.97000,146.37000,Analogue,High,Add,KK4UKC,,,,,,,,,,,,None,162.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+95,145.39000,144.79000,Analogue,High,Add,KI4UKP,,,,,,,,,,,,None,110.9,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+96,146.94000,146.34000,Analogue,High,Add,N3MZ,,,,,,,,,,,,None,91.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+97,145.23000,144.63000,Analogue,High,Add,AG4BV,,,,,,,,,,,,None,110.9,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+98,147.36000,147.96000,Analogue,High,Add,KI4UKP,,,,,,,,,,,,None,110.9,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+99,145.17000,144.57000,Analogue,High,Add,AG4BV,,,,,,,,,,,,None,110.9,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+100,147.12000,147.72000,Analogue,High,Add,AB4BE,,,,,,,,,,,,None,110.9,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+101,444.75000,449.75000,Analogue,High,Add,KF4LZA,,,,,,,,,,,,None,110.9,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+102,443.10000,448.10000,Analogue,High,Add,KG4DWP,,,,,,,,,,,,None,110.9,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+103,441.85000,446.85000,Analogue,High,Add,WA2FOF,,,,,,,,,,,,None,136.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+104,443.97500,448.97500,Analogue,High,Add,K4EEX,,,,,,,,,,,,None,110.9,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+105,443.52500,448.52500,Analogue,High,Add,N1ZGJ,,,,,,,,,,,,None,127.3,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+106,444.85000,449.85000,Analogue,High,Add,KA4EPS,,,,,,,,,,,,None,110.9,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+107,442.05000,447.05000,Analogue,High,Add,K4WRC,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+108,444.12500,449.12500,Analogue,High,Add,KA4EPS,,,,,,,,,,,,None,107.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+109,444.32500,449.32500,Analogue,High,Add,AG4BV,,,,,,,,,,,,None,110.9,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+110,443.92500,448.92500,Analogue,High,Add,KF4ACN,,,,,,,,,,,,None,131.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+111,443.72500,448.72500,Analogue,High,Add,N4KVL,,,,,,,,,,,,None,110.9,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+112,444.30000,449.30000,Analogue,High,Add,KA4EPS,,,,,,,,,,,,None,110.9,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+113,444.35000,449.35000,Analogue,High,Add,WB2SNN,,,,,,,,,,,,None,110.9,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+114,444.22500,449.22500,Analogue,High,Add,W4JUP,,,,,,,,,,,,None,110.9,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+115,444.40000,449.40000,Analogue,High,Add,AG4BV,,,,,,,,,,,,None,110.9,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+116,443.82500,448.82500,Analogue,High,Add,KA4EPS,,,,,,,,,,,,None,110.9,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+117,444.70000,449.70000,Analogue,High,Add,SAR JAX,,,,,,,,,,,,None,127.3,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+118,442.80000,447.80000,Analogue,High,Add,SAR STA,,,,,,,,,,,,None,127.3,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+119,442.10000,447.10000,Analogue,High,Add,SAR TLH,,,,,,,,,,,,None,94.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+120,442.25000,447.25000,Analogue,High,Add,SAR SKY,,,,,,,,,,,,None,146.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+121,442.27500,447.27500,Analogue,High,Add,SAR LKL,,,,,,,,,,,,None,82.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+122,442.85000,447.85000,Analogue,High,Add,SAR ISL,,,,,,,,,,,,None,114.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+123,442.87500,447.87500,Analogue,High,Add,SAR XMS,,,,,,,,,,,,None,123.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+124,443.10000,448.10000,Analogue,High,Add,SAR PRY,,,,,,,,,,,,None,94.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+125,443.50000,448.50000,Analogue,High,Add,SAR EOC,,,,,,,,,,,,None,94.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+126,443.70000,448.70000,Analogue,High,Add,SAR LVO,,,,,,,,,,,,None,110.9,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+127,444.02500,449.02500,Analogue,High,Add,SAR OCA,,,,,,,,,,,,None,123.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+128,444.07500,449.07500,Analogue,High,Add,SAR LKM,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+129,444.15000,449.15000,Analogue,High,Add,SAR STU,,,,,,,,,,,,None,107.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+130,444.17500,449.17500,Analogue,High,Add,SAR PCB,,,,,,,,,,,,None,100.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+131,444.22500,449.22500,Analogue,High,Add,SAR FMY,,,,,,,,,,,,None,136.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+132,444.30000,449.30000,Analogue,High,Add,SAR MAD,,,,,,,,,,,,None,94.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+133,444.37500,449.37500,Analogue,High,Add,SAR SEB,,,,,,,,,,,,None,107.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+134,444.72500,449.72500,Analogue,High,Add,SAR MLT,,,,,,,,,,,,None,100.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+135,444.75000,449.75000,Analogue,High,Add,SAR CHP,,,,,,,,,,,,None,100.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+136,444.90000,449.90000,Analogue,High,Add,SAR CRV,,,,,,,,,,,,None,100.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+137,444.95000,449.95000,Analogue,High,Add,SAR NAP,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+138,444.97500,449.97500,Analogue,High,Add,SAR CLR,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+139,146.92500,146.32500,Analogue,High,Add,KI4UWC,,,,,,,,,,,,None,156.7,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+140,146.67000,146.07000,Analogue,High,Add,K4BT,,,,,,,,,,,,None,127.3,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+141,147.22500,147.82500,Analogue,High,Add,KI4UWC,,,,,,,,,,,,None,156.7,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+142,145.13000,144.53000,Analogue,High,Add,WB4EN,,,,,,,,,,,,None,100.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+143,444.50000,449.50000,Analogue,High,Add,K4BT,,,,,,,,,,,,None,127.3,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+144,146.70000,146.10000,Analogue,High,Add,W4IZ,,,,,,,,,,,,None,127.3,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+145,146.76000,146.16000,Analogue,High,Add,W4RNG,,,,,,,,,,,,None,127.3,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+146,146.95500,146.35500,Analogue,High,Add,WJ4EOC,,,,,,,,,,,,None,127.3,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+147,147.39000,147.99000,Analogue,High,Add,KB4ARS,,,,,,,,,,,,None,127.3,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+148,145.29000,144.69000,Analogue,High,Add,N4GIH,,,,,,,,,,,,None,127.3,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+149,444.20000,449.20000,Analogue,High,Add,K4QHR,,,,,,,,,,,,None,127.3,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+150,444.40000,449.40000,Analogue,High,Add,W4IZ,,,,,,,,,,,,None,127.3,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+151,444.67500,449.67500,Analogue,High,Add,W4RNG,,,,,,,,,,,,None,127.3,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+152,444.82500,449.82500,Analogue,High,Add,W4IJJ,,,,,,,,,,,,None,156.7,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+153,444.92500,449.92500,Analogue,High,Add,N4GIH,,,,,,,,,,,,None,127.3,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+154,444.85000,449.85000,Analogue,High,Add,WJ4DD,,,,,,,,,,,,None,131.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+155,145.17000,144.57000,Analogue,High,Add,AB4EY,,,,,,,,,,,,None,107.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+156,145.21000,144.61000,Analogue,High,Add,KX4EOC,,,,,,,,,,,,None,127.3,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+157,146.62500,146.02500,Analogue,High,Add,KF4MX,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+158,146.80500,146.20500,Analogue,High,Add,KK4BD,,,,,,,,,,,,None,127.3,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+159,147.01500,147.61500,Analogue,High,Add,KX4EOC,,,,,,,,,,,,None,127.3,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+160,146.83500,146.23500,Analogue,High,Add,W4NAS,,,,,,,,,,,,None,127.3,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+161,147.00000,146.40000,Analogue,High,Add,W4NAS,,,,,,,,,,,,None,127.3,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+162,146.46000,146.46000,Analogue,High,Add,SPX 460,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+163,146.49000,146.49000,Analogue,High,Add,SPX 490,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+164,146.58000,146.58000,Analogue,High,Add,SPX 580,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+165,147.42000,147.42000,Analogue,High,Add,SPX 420,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+166,147.45000,147.45000,Analogue,High,Add,SPX 450,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+167,52.52500,52.52500,Analogue,High,Add,52.525 6M,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+168,29.60000,29.60000,Analogue,High,Add,29.600 10M,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+169,223.50000,223.50000,Analogue,High,Add,223.5 1.25,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+170,144.39000,144.39000,Analogue,High,Add,APRS,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+171,145.80000,145.80000,Analogue,High,Add,ISS VOICE,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R
+172,437.80000,145.99000,Analogue,High,Add,ISS RPT,,,,,,,,,,,,None,67.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+173,436.79500,145.85000,Analogue,High,Add,SO-50,,,,,,,,,,,,None,67.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+174,162.55000,162.55000,Analogue,High,Add,NOAA MIA,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R
+175,162.50000,162.50000,Analogue,High,Add,NOAA HIA,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R
+176,162.47500,162.47500,Analogue,High,Add,NOAA WPB,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R
+177,162.42500,162.42500,Analogue,High,Add,NOAA PRN,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R
+178,162.45000,162.45000,Analogue,High,Add,NOAA 450,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R
+179,162.40000,162.40000,Analogue,High,Add,NOAA 400,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R
+180,162.52500,162.52500,Analogue,High,Add,NOAA 525,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R
+181,121.50000,121.50000,Analogue,High,Add,AIR GUARD,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+182,243.00000,243.00000,Analogue,High,Add,MIL GUARD,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+183,122.75000,122.75000,Analogue,High,Add,AIR-AIR,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+184,123.02500,123.02500,Analogue,High,Add,HELO,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+185,122.90000,122.90000,Analogue,High,Add,MULTICOM,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+186,123.10000,123.10000,Analogue,High,Add,SAR AIR,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+187,122.95000,122.95000,Analogue,High,Add,UNICOM,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+188,135.00000,135.00000,Analogue,High,Add,FLL ATIS,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+189,119.30000,119.30000,Analogue,High,Add,FLL TWR,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+190,120.20000,120.20000,Analogue,High,Add,FLL TWR2,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+191,121.40000,121.40000,Analogue,High,Add,FLL GND,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+192,121.70000,121.70000,Analogue,High,Add,FLL GND2,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+193,128.40000,128.40000,Analogue,High,Add,FLL CLNC,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+194,118.17500,118.17500,Analogue,High,Add,FLL RAMP N,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+195,129.87500,129.87500,Analogue,High,Add,FLL RAMP S,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+196,119.85000,119.85000,Analogue,High,Add,FXE ATIS,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+197,120.90000,120.90000,Analogue,High,Add,FXE TWR,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+198,121.75000,121.75000,Analogue,High,Add,FXE GND,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+199,127.95000,127.95000,Analogue,High,Add,FXE CLNC,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+200,119.15000,119.15000,Analogue,High,Add,MIA ATIS A,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+201,133.67500,133.67500,Analogue,High,Add,MIA ATIS D,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+202,118.30000,118.30000,Analogue,High,Add,MIA TWR N,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+203,123.90000,123.90000,Analogue,High,Add,MIA TWR S,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+204,121.80000,121.80000,Analogue,High,Add,MIA GND,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+205,127.50000,127.50000,Analogue,High,Add,MIA GND2,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+206,135.35000,135.35000,Analogue,High,Add,MIA CLNC,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+207,118.10000,118.10000,Analogue,High,Add,MIA APP,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+208,119.70000,119.70000,Analogue,High,Add,MIA DEP,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+209,120.50000,120.50000,Analogue,High,Add,MIA AP 1,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+210,124.85000,124.85000,Analogue,High,Add,MIA AP 2,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+211,125.50000,125.50000,Analogue,High,Add,MIA AP 3,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+212,125.75000,125.75000,Analogue,High,Add,MIA AP 4,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+213,126.05000,126.05000,Analogue,High,Add,MIA AP 5,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+214,126.85000,126.85000,Analogue,High,Add,MIA AP 6,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+215,128.60000,128.60000,Analogue,High,Add,MIA AP 7,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+216,132.02500,132.02500,Analogue,High,Add,MIA AP 8,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+217,133.77500,133.77500,Analogue,High,Add,MIA AP 9,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+218,123.75000,123.75000,Analogue,High,Add,PBI ATIS,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+219,119.10000,119.10000,Analogue,High,Add,PBI TWR,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+220,118.75000,118.75000,Analogue,High,Add,PBI TWR2,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+221,121.90000,121.90000,Analogue,High,Add,PBI GND,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+222,121.60000,121.60000,Analogue,High,Add,PBI CLNC,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+223,125.20000,125.20000,Analogue,High,Add,PBI APP S,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+224,128.30000,128.30000,Analogue,High,Add,PBI APP N,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+225,156.80000,156.80000,Analogue,High,Add,MAR 16,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R
+226,156.45000,156.45000,Analogue,High,Add,MAR 09,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R
+227,157.10000,157.10000,Analogue,High,Add,MAR 22A,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R
+228,157.05000,157.05000,Analogue,High,Add,MAR 21A,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R
+229,157.15000,157.15000,Analogue,High,Add,MAR 23A,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R
+230,157.17500,157.17500,Analogue,High,Add,MAR 83A,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R
+231,157.07500,157.07500,Analogue,High,Add,MAR 81A,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R
+232,156.65000,156.65000,Analogue,High,Add,MAR 13,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R
+233,156.30000,156.30000,Analogue,High,Add,MAR 06,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R
+234,156.60000,156.60000,Analogue,High,Add,MAR 12,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R
+235,156.70000,156.70000,Analogue,High,Add,MAR 14,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R
+236,156.85000,156.85000,Analogue,High,Add,MAR 17,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R
+237,156.27500,156.27500,Analogue,High,Add,MAR 65A,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R
+238,156.32500,156.32500,Analogue,High,Add,MAR 66A,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R
+239,156.37500,156.37500,Analogue,High,Add,MAR 67,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R
+240,156.42500,156.42500,Analogue,High,Add,MAR 68,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R
+241,156.47500,156.47500,Analogue,High,Add,MAR 69,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R
+242,156.57500,156.57500,Analogue,High,Add,MAR 71,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R
+243,156.62500,156.62500,Analogue,High,Add,MAR 72,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R
+244,156.87500,156.87500,Analogue,High,Add,MAR 77,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R
+245,156.92500,156.92500,Analogue,High,Add,MAR 78A,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R
+246,155.75250,155.75250,Analogue,High,Add,VCALL10,,,,,,,,,,,,None,None,Narrow,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R
+247,151.13750,151.13750,Analogue,High,Add,VTAC11,,,,,,,,,,,,None,None,Narrow,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R
+248,154.45250,154.45250,Analogue,High,Add,VTAC12,,,,,,,,,,,,None,None,Narrow,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R
+249,158.73750,158.73750,Analogue,High,Add,VTAC13,,,,,,,,,,,,None,None,Narrow,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R
+250,159.47250,159.47250,Analogue,High,Add,VTAC14,,,,,,,,,,,,None,None,Narrow,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R
+251,154.28000,154.28000,Analogue,High,Add,VFIRE21,,,,,,,,,,,,None,None,Narrow,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R
+252,154.26500,154.26500,Analogue,High,Add,VFIRE22,,,,,,,,,,,,None,None,Narrow,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R
+253,154.29500,154.29500,Analogue,High,Add,VFIRE23,,,,,,,,,,,,None,None,Narrow,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R
+254,155.34000,155.34000,Analogue,High,Add,VMED28,,,,,,,,,,,,None,None,Narrow,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R
+255,155.47500,155.47500,Analogue,High,Add,VLAW31,,,,,,,,,,,,None,None,Narrow,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R
+256,453.21250,453.21250,Analogue,High,Add,UCALL40,,,,,,,,,,,,None,None,Narrow,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R
+257,453.46250,453.46250,Analogue,High,Add,UTAC41,,,,,,,,,,,,None,None,Narrow,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R
+258,453.71250,453.71250,Analogue,High,Add,UTAC42,,,,,,,,,,,,None,None,Narrow,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R
+259,453.86250,453.86250,Analogue,High,Add,UTAC43,,,,,,,,,,,,None,None,Narrow,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R
+260,851.01250,851.01250,Analogue,High,Add,8CALL90,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R
+261,851.51250,851.51250,Analogue,High,Add,8TAC91,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R
+262,852.01250,852.01250,Analogue,High,Add,8TAC92,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R
+263,852.51250,852.51250,Analogue,High,Add,8TAC93,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R
+264,853.01250,853.01250,Analogue,High,Add,8TAC94,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R
+265,462.56250,462.56250,Analogue,Low,Add,GMRS 1,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+266,462.58750,462.58750,Analogue,Low,Add,GMRS 2,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+267,462.61250,462.61250,Analogue,Low,Add,GMRS 3,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+268,462.63750,462.63750,Analogue,Low,Add,GMRS 4,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+269,462.66250,462.66250,Analogue,Low,Add,GMRS 5,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+270,462.68750,462.68750,Analogue,Low,Add,GMRS 6,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+271,462.71250,462.71250,Analogue,Low,Add,GMRS 7,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+272,467.56250,467.56250,Analogue,Low,Add,GMRS 8,,,,,,,,,,,,None,None,Narrow,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+273,467.58750,467.58750,Analogue,Low,Add,GMRS 9,,,,,,,,,,,,None,None,Narrow,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+274,467.61250,467.61250,Analogue,Low,Add,GMRS 10,,,,,,,,,,,,None,None,Narrow,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+275,467.63750,467.63750,Analogue,Low,Add,GMRS 11,,,,,,,,,,,,None,None,Narrow,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+276,467.66250,467.66250,Analogue,Low,Add,GMRS 12,,,,,,,,,,,,None,None,Narrow,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+277,467.68750,467.68750,Analogue,Low,Add,GMRS 13,,,,,,,,,,,,None,None,Narrow,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+278,467.71250,467.71250,Analogue,Low,Add,GMRS 14,,,,,,,,,,,,None,None,Narrow,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+279,462.55000,462.55000,Analogue,High,Add,GMRS 15,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+280,462.57500,462.57500,Analogue,High,Add,GMRS 16,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+281,462.60000,462.60000,Analogue,High,Add,GMRS 17,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+282,462.62500,462.62500,Analogue,High,Add,GMRS 18,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+283,462.65000,462.65000,Analogue,High,Add,GMRS 19,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+284,462.67500,462.67500,Analogue,High,Add,GMRS 20,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+285,462.70000,462.70000,Analogue,High,Add,GMRS 21,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+286,462.72500,462.72500,Analogue,High,Add,GMRS 22,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+287,462.55000,467.55000,Analogue,High,Add,GMRS 15R,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+288,462.57500,467.57500,Analogue,High,Add,GMRS 16R,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+289,462.60000,467.60000,Analogue,High,Add,GMRS 17R,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+290,462.62500,467.62500,Analogue,High,Add,GMRS 18R,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+291,462.65000,467.65000,Analogue,High,Add,GMRS 19R,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+292,462.67500,467.67500,Analogue,High,Add,GMRS 20R,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+293,462.70000,467.70000,Analogue,High,Add,GMRS 21R,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+294,462.72500,467.72500,Analogue,High,Add,GMRS 22R,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+295,151.82000,151.82000,Analogue,High,Add,MURS 1,,,,,,,,,,,,None,None,Narrow,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R
+296,151.88000,151.88000,Analogue,High,Add,MURS 2,,,,,,,,,,,,None,None,Narrow,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R
+297,151.94000,151.94000,Analogue,High,Add,MURS 3,,,,,,,,,,,,None,None,Narrow,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R
+298,154.57000,154.57000,Analogue,High,Add,MURS 4,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R
+299,154.60000,154.60000,Analogue,High,Add,MURS 5,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R
+300,26.96500,26.96500,Analogue,High,Add,CB 1,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+301,26.97500,26.97500,Analogue,High,Add,CB 2,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+302,26.98500,26.98500,Analogue,High,Add,CB 3,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+303,27.00500,27.00500,Analogue,High,Add,CB 4,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+304,27.01500,27.01500,Analogue,High,Add,CB 5,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+305,27.02500,27.02500,Analogue,High,Add,CB 6,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+306,27.03500,27.03500,Analogue,High,Add,CB 7,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+307,27.05500,27.05500,Analogue,High,Add,CB 8,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+308,27.06500,27.06500,Analogue,High,Add,CB 9,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+309,27.07500,27.07500,Analogue,High,Add,CB 10,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+310,27.08500,27.08500,Analogue,High,Add,CB 11,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+311,27.10500,27.10500,Analogue,High,Add,CB 12,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+312,27.11500,27.11500,Analogue,High,Add,CB 13,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+313,27.12500,27.12500,Analogue,High,Add,CB 14,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+314,27.13500,27.13500,Analogue,High,Add,CB 15,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+315,27.15500,27.15500,Analogue,High,Add,CB 16,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+316,27.16500,27.16500,Analogue,High,Add,CB 17,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+317,27.17500,27.17500,Analogue,High,Add,CB 18,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+318,27.18500,27.18500,Analogue,High,Add,CB 19,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+319,27.20500,27.20500,Analogue,High,Add,CB 20,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+320,27.21500,27.21500,Analogue,High,Add,CB 21,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+321,27.22500,27.22500,Analogue,High,Add,CB 22,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+322,27.25500,27.25500,Analogue,High,Add,CB 23,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+323,27.23500,27.23500,Analogue,High,Add,CB 24,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+324,27.24500,27.24500,Analogue,High,Add,CB 25,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+325,27.26500,27.26500,Analogue,High,Add,CB 26,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+326,27.27500,27.27500,Analogue,High,Add,CB 27,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+327,27.28500,27.28500,Analogue,High,Add,CB 28,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+328,27.29500,27.29500,Analogue,High,Add,CB 29,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+329,27.30500,27.30500,Analogue,High,Add,CB 30,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+330,27.31500,27.31500,Analogue,High,Add,CB 31,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+331,27.32500,27.32500,Analogue,High,Add,CB 32,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+332,27.33500,27.33500,Analogue,High,Add,CB 33,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+333,27.34500,27.34500,Analogue,High,Add,CB 34,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+334,27.35500,27.35500,Analogue,High,Add,CB 35,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+335,27.36500,27.36500,Analogue,High,Add,CB 36,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+336,27.37500,27.37500,Analogue,High,Add,CB 37,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+337,27.38500,27.38500,Analogue,High,Add,CB 38,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+338,27.39500,27.39500,Analogue,High,Add,CB 39,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+339,27.40500,27.40500,Analogue,High,Add,CB 40,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,AM,R
+340,448.40000,448.40000,Analogue,High,Add,NAS Pensac,,,,,,,,,,,,88.5,88.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+341,443.97500,448.97500,Analogue,High,Add,NAS WHTG F,,,,,,,,,,,,None,100.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+342,145.25000,144.65000,Analogue,High,Add,NAS Whitin,,,,,,,,,,,,None,100.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+343,146.65500,146.05500,Analogue,High,Add,WD4CKU,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+344,442.95000,444.95000,Analogue,High,Add,N4NID,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+345,146.73000,146.13000,Analogue,High,Add,K4DTV,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+346,147.00000,147.60000,Analogue,High,Add,W4RH,,,,,,,,,,,,None,100.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+347,147.37500,147.97500,Analogue,High,Add,KJ4JAH,,,,,,,,,,,,None,100.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+348,443.75000,448.75000,Analogue,High,Add,KG4IDW,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+349,444.12500,449.12500,Analogue,High,Add,KM4DEF,,,,,,,,,,,,None,100.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+350,146.91000,146.31000,Analogue,High,Add,KF4KQE,,,,,,,,,,,,None,100.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+351,145.11000,144.51000,Analogue,High,Add,N4LMI,,,,,,,,,,,,None,100.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+352,146.94000,146.34000,Analogue,High,Add,KE4FD,,,,,,,,,,,,None,100.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+353,145.33000,144.73000,Analogue,High,Add,AC4QB,,,,,,,,,,,,None,100.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+354,146.74500,146.14500,Analogue,High,Add,KF4JMM,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+355,444.50000,449.50000,Analogue,High,Add,KF4JMM,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+356,146.62500,146.02500,Analogue,High,Add,N4PTW,,,,,,,,,,,,None,100.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+357,443.20000,448.20000,Analogue,High,Add,KJ4BDU,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+358,224.25000,222.65000,Analogue,High,Add,KV4ATV,,,,,,,,,,,,None,100.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+359,146.67000,146.07000,Analogue,High,Add,W4BKD,,,,,,,,,,,,None,123.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+360,147.30000,147.90000,Analogue,High,Add,W4WEB,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+361,146.71500,146.11500,Analogue,High,Add,KG4ITD,,,,,,,,,,,,None,94.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+362,444.97500,449.97500,Analogue,High,Add,K4GFD,,,,,,,,,,,,None,94.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+363,147.39000,147.99000,Analogue,High,Add,NX4DN,,,,,,,,,,,,None,94.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+364,444.12500,449.12500,Analogue,High,Add,170 mile m,,,,,,,,,,,,None,94.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+365,145.23000,144.63000,Analogue,High,Add,W4CPN,,,,,,,,,,,,None,123.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+366,147.16500,147.76500,Analogue,High,Add,W4EAF,,,,,,,,,,,,None,94.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+367,444.45000,449.45000,Analogue,High,Add,WCSO,,,,,,,,,,,,None,94.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+368,146.91000,146.31000,Analogue,High,Add,K4TLH,,,,,,,,,,,,None,94.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+369,146.61000,146.01000,Analogue,High,Add,N4PG,,,,,,,,,,,,None,203.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+370,147.03000,147.63000,Analogue,High,Add,K4TLH,,,,,,,,,,,,None,94.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+371,443.95000,448.95000,Analogue,High,Add,AE4S,,,,,,,,,,,,None,94.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+372,146.65500,146.05500,Analogue,High,Add,AE4S,,,,,,,,,,,,None,94.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+373,444.00000,449.00000,Analogue,High,Add,Tallahasse,,,,,,,,,,,,None,94.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+374,444.40000,449.40000,Analogue,High,Add,Capital Re,,,,,,,,,,,,None,131.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+375,145.43000,144.83000,Analogue,High,Add,WX4JEF,,,,,,,,,,,,None,94.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+376,444.10000,449.10000,Analogue,High,Add,K4III,,,,,,,,,,,,None,94.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+377,145.35000,144.75000,Analogue,High,Add,K4PRY,,,,,,,,,,,,None,123.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+378,146.97000,146.37000,Analogue,High,Add,K4PRY,,,,,,,,,,,,None,123.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+379,145.11000,144.51000,Analogue,High,Add,SOUTH OF I,,,,,,,,,,,,None,123.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+380,146.74500,146.14500,Analogue,High,Add,K4PRY,,,,,,,,,,,,None,94.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+381,442.92500,447.92500,Analogue,High,Add,N4SVC,,,,,,,,,,,,None,127.3,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+382,147.28500,147.88500,Analogue,High,Add,KE4HDG,,,,,,,,,,,,None,123.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+383,147.39000,147.99000,Analogue,High,Add,W4DAK,,,,,,,,,,,,None,123.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+384,145.49000,144.89000,Analogue,High,Add,NF4CQ,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+385,444.90000,449.90000,Analogue,High,Add,NF4CQ,,,,,,,,,,,,None,110.9,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+386,147.18000,147.78000,Analogue,High,Add,NF4CA,,,,,,,,,,,,None,123.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+387,146.94000,146.34000,Analogue,High,Add,WA4ZFQ,,,,,,,,,,,,None,123.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+388,444.87500,449.87500,Analogue,High,Add,United Sta,,,,,,,,,,,,None,123.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+389,224.90000,223.30000,Analogue,High,Add,WA8ZYT,,,,,,,,,,,,None,123.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+390,147.33000,147.93000,Analogue,High,Add,K4NCA,,,,,,,,,,,,None,123.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+391,146.85000,146.25000,Analogue,High,Add,WCJB-TV To,,,,,,,,,,,,None,123.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+392,444.98750,449.98750,Analogue,High,Add,WCJB-TV To,,,,,,,,,,,,None,123.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+393,444.58750,449.58750,Analogue,High,Add,WCJB-TV To,,,,,,,,,,,,None,123.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+394,147.27000,147.87000,Analogue,High,Add,WCJB-TV To,,,,,,,,,,,,None,123.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+395,224.16000,222.56000,Analogue,High,Add,WCJB Tower,,,,,,,,,,,,None,123.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+396,146.82000,146.22000,Analogue,High,Add,Devil's Mi,,,,,,,,,,,,None,123.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+397,146.98500,146.38500,Analogue,High,Add,Devil's Mi,,,,,,,,,,,,None,123.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+398,444.92500,449.92500,Analogue,High,Add,Devil's Mi,,,,,,,,,,,,None,123.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+399,146.91000,146.31000,Analogue,High,Add,W4DFU,,,,,,,,,,,,None,123.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+400,146.42000,146.42000,Analogue,High,Add,HAMV42,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+401,146.48500,146.48500,Analogue,High,Add,HAMV48,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+402,146.53000,146.53000,Analogue,High,Add,HAMV53,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+403,146.72500,146.72500,Analogue,High,Add,HAMV72,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+404,446.02500,446.02500,Analogue,High,Add,HAM U2,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+405,446.03000,446.03000,Analogue,High,Add,HAM U3,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+406,445.97500,445.97500,Analogue,High,Add,HAM U4,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+407,444.05000,449.05000,Analogue,High,Add,KB2TZ,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+408,224.76000,223.16000,Analogue,High,Add,W4BEN,,,,,,,,,,,,None,110.9,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+409,224.40000,222.80000,Analogue,High,Add,KF4LZA,,,,,,,,,,,,None,110.9,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+410,444.92500,449.92500,Analogue,High,Add,KA4EPS,,,,,,,,,,,,None,110.9,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+411,444.97500,449.97500,Analogue,High,Add,KF4LZA,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+412,443.20000,448.20000,Analogue,High,Add,Florida Tu,,,,,,,,,,,,None,110.9,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+413,146.85000,146.25000,Analogue,High,Add,K4PAL,,,,,,,,,,,,None,91.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+414,147.37500,147.97500,Analogue,High,Add,K4PAL,,,,,,,,,,,,None,91.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+415,442.25000,447.25000,Analogue,High,Add,K4PAL,,,,,,,,,,,,None,114.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+416,147.37500,147.97500,Analogue,High,Add,K4PAL,,,,,,,,,,,,None,118.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+417,147.13500,147.73500,Analogue,High,Add,KC4MND,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+418,444.22500,449.22500,Analogue,High,Add,KE4YUW,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+419,444.65000,449.65000,Analogue,High,Add,Florida Tu,,,,,,,,,,,,None,127.3,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+420,443.45000,448.45000,Analogue,High,Add,AE4EQ,,,,,,,,,,,,None,110.9,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+421,443.92500,448.92500,Analogue,High,Add,AE4EQ,,,,,,,,,,,,None,110.9,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+422,443.05000,448.05000,Analogue,High,Add,N4CR,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+423,442.07500,447.07500,Analogue,High,Add,KI4GQO,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+424,442.17500,447.17500,Analogue,High,Add,W4ILQ,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+425,442.70000,447.70000,Analogue,High,Add,W4MBU,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+426,224.50000,222.90000,Analogue,High,Add,W4MBU,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+427,443.92500,448.92500,Analogue,High,Add,KF4ACN,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+428,145.51500,145.51500,Analogue,High,Add,W. 37th St,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+429,444.40000,449.40000,Analogue,High,Add,W4MBU,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+430,224.00000,222.40000,Analogue,High,Add,W4MBU,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+431,146.76000,146.16000,Analogue,High,Add,Clewiston ,,,,,,,,,,,,None,97.4,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+432,145.35000,144.75000,Analogue,High,Add,WB4TWQ,,,,,,,,,,,,None,127.3,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+433,442.60000,447.60000,Analogue,High,Add,Ocean Reef,,,,,,,,,,,,None,94.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+434,146.62500,146.02500,Analogue,High,Add,W4JUP,,,,,,,,,,,,None,110.9,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+435,147.06000,147.66000,Analogue,High,Add,South Fork,,,,,,,,,,,,None,107.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+436,145.15000,144.55000,Analogue,High,Add,EOC Tower,,,,,,,,,,,,None,107.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+437,442.57500,447.57500,Analogue,High,Add,Hospital,,,,,,,,,,,,None,110.9,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+438,444.35000,449.35000,Analogue,High,Add,Savanna Cl,,,,,,,,,,,,None,141.3,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+439,443.65000,448.65000,Analogue,High,Add,K4PSL,,,,,,,,,,,,None,107.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+440,442.00000,447.00000,Analogue,High,Add,Tradition ,,,,,,,,,,,,None,107.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+441,444.87500,449.87500,Analogue,High,Add,Card Sound,,,,,,,,,,,,None,94.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+442,146.61000,146.01000,Analogue,High,Add,WX4SFL,,,,,,,,,,,,None,94.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+443,443.47500,448.47500,Analogue,High,Add,Port St. L,,,,,,,,,,,,None,107.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+444,442.65000,447.65000,Analogue,High,Add,KB4ELI,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+445,147.19500,147.79500,Analogue,High,Add,K4OKE,,,,,,,,,,,,None,100.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+446,444.05000,449.05000,Analogue,High,Add,K4OKE,,,,,,,,,,,,None,100.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+447,147.09000,147.69000,Analogue,High,Add,K4OKE,,,,,,,,,,,,None,100.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+448,444.87500,449.87500,Analogue,High,Add,Golden gat,,,,,,,,,,,,None,67.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+449,443.45000,448.45000,Analogue,High,Add,Mile marke,,,,,,,,,,,,None,94.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+450,146.71500,146.11500,Analogue,High,Add,N2FSU,,,,,,,,,,,,None,74.4,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+451,444.60000,449.60000,Analogue,High,Add,W4SLC,,,,,,,,,,,,None,107.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+452,146.77500,146.17500,Analogue,High,Add,AF4CN,,,,,,,,,,,,None,107.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+453,443.40000,448.40000,Analogue,High,Add,JW Marriot,,,,,,,,,,,,None,141.3,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+454,147.24000,147.84000,Analogue,High,Add,EOC,,,,,,,,,,,,None,107.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+455,147.50500,146.90500,Analogue,High,Add,KC1AR,,,,,,,,,,,,None,67.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+456,147.28500,147.88500,Analogue,High,Add,Lehigh Med,,,,,,,,,,,,None,136.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+457,146.85000,146.25000,Analogue,High,Add,County Bar,,,,,,,,,,,,None,141.3,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+458,146.98500,146.38500,Analogue,High,Add,South Shor,,,,,,,,,,,,None,141.3,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+459,443.65000,448.65000,Analogue,High,Add,South Coll,,,,,,,,,,,,None,141.3,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+460,443.90000,448.90000,Analogue,High,Add,N5ICT,,,,,,,,,,,,None,67.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+461,224.38000,222.78000,Analogue,High,Add,KC1AR,,,,,,,,,,,,None,67.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+462,146.64000,146.04000,Analogue,High,Add,WA3JGC,,,,,,,,,,,,None,136.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+463,443.10000,448.10000,Analogue,High,Add,KC4RPP,,,,,,,,,,,,None,67.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+464,444.77500,449.77500,Analogue,High,Add,AC4TM,,,,,,,,,,,,None,136.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+465,224.52000,222.92000,Analogue,High,Add,W2PAX,,,,,,,,,,,,None,136.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+466,147.10500,147.70500,Analogue,High,Add,City Hall,,,,,,,,,,,,None,94.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+467,147.16500,147.76500,Analogue,High,Add,Lee County,,,,,,,,,,,,None,127.3,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+468,147.34500,147.94500,Analogue,High,Add,Lee County,,,,,,,,,,,,None,136.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+469,442.45000,447.45000,Analogue,High,Add,AA4JS,,,,,,,,,,,,None,136.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+470,145.27000,144.67000,Analogue,High,Add,W3IFI,,,,,,,,,,,,None,151.4,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+471,443.70000,448.70000,Analogue,High,Add,W4OT,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+472,443.95000,448.95000,Analogue,High,Add,Happiness ,,,,,,,,,,,,None,100.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+473,145.21000,144.61000,Analogue,High,Add,Lake Placi,,,,,,,,,,,,None,100.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+474,147.04500,147.64500,Analogue,High,Add,Happiness ,,,,,,,,,,,,None,100.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+475,444.45000,449.45000,Analogue,High,Add,WB4FOW,,,,,,,,,,,,None,77.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+476,145.17000,144.57000,Analogue,High,Add,KG4VDS,,,,,,,,,,,,None,136.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+477,145.39000,144.79000,Analogue,High,Add,K4QCW,,,,,,,,,,,,None,136.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+478,146.88000,146.28000,Analogue,High,Add,North Ft M,,,,,,,,,,,,None,136.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+479,146.82000,146.22000,Analogue,High,Add,FGCU Campu,,,,,,,,,,,,None,136.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+480,444.85000,449.85000,Analogue,High,Add,KA4EPS,,,,,,,,,,,,None,107.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+481,444.72500,449.72500,Analogue,High,Add,KN2R,,,,,,,,,,,,None,136.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+482,442.42500,447.42500,Analogue,High,Add,KN2R,,,,,,,,,,,,None,136.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+483,146.61000,146.01000,Analogue,High,Add,KN2R,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+484,147.22500,147.82500,Analogue,High,Add,K4SJC,,,,,,,,,,,,None,136.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+485,147.27000,147.87000,Analogue,High,Add,Highlands ,,,,,,,,,,,,None,100.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+486,442.06250,447.06250,Analogue,High,Add,NI4CE,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+487,147.25500,147.85500,Analogue,High,Add,Mile marke,,,,,,,,,,,,None,94.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+488,444.85000,449.85000,Analogue,High,Add,MM-48,,,,,,,,,,,,None,94.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+489,444.02500,449.02500,Analogue,High,Add,KA4EPS,,,,,,,,,,,,None,94.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+490,443.42500,448.42500,Analogue,High,Add,W4SBL,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+491,442.90000,447.90000,Analogue,High,Add,,,,,,,,,,,,,None,100.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+492,444.85000,449.85000,Analogue,High,Add,K0RTU,,,,,,,,,,,,None,136.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+493,444.97500,449.97500,Analogue,High,Add,WX4E,,,,,,,,,,,,None,136.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+494,146.74500,146.14500,Analogue,High,Add,WX4E,,,,,,,,,,,,None,136.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+495,146.68500,146.08500,Analogue,High,Add,KF4QWC,,,,,,,,,,,,None,136.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+496,147.07500,147.67500,Analogue,High,Add,W4MIN,,,,,,,,,,,,None,100.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+497,444.20000,449.20000,Analogue,High,Add,W4MIN,,,,,,,,,,,,None,100.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+498,442.35000,447.35000,Analogue,High,Add,Lake Dento,,,,,,,,,,,,None,100.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+499,444.82500,449.82500,Analogue,High,Add,Bombing Ra,,,,,,,,,,,,None,100.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+500,147.25500,147.85500,Analogue,High,Add,County tow,,,,,,,,,,,,None,136.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+501,146.67000,146.07000,Analogue,High,Add,MM-34,,,,,,,,,,,,None,94.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+502,442.40000,447.40000,Analogue,High,Add,MM-34,,,,,,,,,,,,None,94.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+503,145.37000,144.77000,Analogue,High,Add,N2GKG,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+504,444.97500,449.97500,Analogue,High,Add,,,,,,,,,,,,,None,107.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+505,147.18000,147.78000,Analogue,High,Add,W4MIN,,,,,,,,,,,,None,100.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+506,146.89500,146.29500,Analogue,High,Add,K4EOC,,,,,,,,,,,,None,107.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+507,146.85000,146.25000,Analogue,High,Add,Turkey Cre,,,,,,,,,,,,None,107.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+508,444.60000,449.60000,Analogue,High,Add,N9OJ,,,,,,,,,,,,None,82.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+509,146.86500,146.26500,Analogue,High,Add,Charlotte ,,,,,,,,,,,,None,136.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+510,145.47000,144.87000,Analogue,High,Add,Sun Trust ,,,,,,,,,,,,None,107.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+511,444.90000,449.90000,Analogue,High,Add,Florida In,,,,,,,,,,,,None,118.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+512,146.61000,146.01000,Analogue,High,Add,Holmes Reg,,,,,,,,,,,,None,107.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+513,146.62500,146.02500,Analogue,High,Add,N4EMH,,,,,,,,,,,,None,127.3,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+514,442.32500,447.32500,Analogue,High,Add,N4EMH,,,,,,,,,,,,None,127.3,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+515,444.95000,449.95000,Analogue,High,Add,WC4PEM,,,,,,,,,,,,None,127.3,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+516,147.12000,147.72000,Analogue,High,Add,W4AC,,,,,,,,,,,,None,136.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+517,146.50500,146.50500,Analogue,High,Add,W8YNY,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+518,442.02500,447.02500,Analogue,High,Add,KI4SWB,,,,,,,,,,,,None,118.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+519,146.80500,146.20500,Analogue,High,Add,W4AC,,,,,,,,,,,,None,100.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+520,147.33000,147.93000,Analogue,High,Add,K4LKW,,,,,,,,,,,,None,127.3,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+521,146.94000,146.34000,Analogue,High,Add,Kennedy Sp,,,,,,,,,,,,None,107.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+522,444.70000,449.70000,Analogue,High,Add,Mile marke,,,,,,,,,,,,None,94.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+523,147.34500,147.94500,Analogue,High,Add,US-1 mile ,,,,,,,,,,,,None,94.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+524,444.31250,449.31250,Analogue,High,Add,NI4CE,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+525,442.95000,447.95000,Analogue,High,Add,NI4CE,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+526,145.43000,144.83000,Analogue,High,Add,Cox radio ,,,,,,,,,,,,None,100.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+527,442.05000,447.05000,Analogue,High,Add,KB2WVY,,,,,,,,,,,,None,100.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+528,444.87500,449.87500,Analogue,High,Add,Cocoa Beac,,,,,,,,,,,,None,107.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+529,147.13500,147.73500,Analogue,High,Add,K4EOC,,,,,,,,,,,,None,107.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+530,444.52500,449.52500,Analogue,High,Add,K4EOC,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+531,444.40000,449.40000,Analogue,High,Add,KSC,,,,,,,,,,,,None,91.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+532,442.13750,447.13750,Analogue,High,Add,NI4CE,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+533,442.40000,447.40000,Analogue,High,Add,Rt 681 and,,,,,,,,,,,,None,100.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+534,146.88000,146.28000,Analogue,High,Add,Rockledge ,,,,,,,,,,,,None,107.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+535,146.98500,146.38500,Analogue,High,Add,WC4PEM,,,,,,,,,,,,None,127.3,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+536,442.82500,447.82500,Analogue,High,Add,NI4CE,,,,,,,,,,,,None,100.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+537,146.71500,146.11500,Analogue,High,Add,N4SRC,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+538,224.12000,222.52000,Analogue,High,Add,Kennedy Sp,,,,,,,,,,,,None,123.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+539,145.37000,144.77000,Analogue,High,Add,W2SDB,,,,,,,,,,,,None,156.7,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+540,444.65000,449.65000,Analogue,High,Add,FDOT Tower,,,,,,,,,,,,None,107.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+541,147.36000,147.96000,Analogue,High,Add,Parrish Me,,,,,,,,,,,,None,107.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+542,145.35000,144.75000,Analogue,High,Add,KG4EOC,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+543,444.10000,449.10000,Analogue,High,Add,KG4EOC,,,,,,,,,,,,None,123.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+544,146.79000,146.19000,Analogue,High,Add,W4SIE,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+545,444.80000,449.80000,Analogue,High,Add,NX4Y,,,,,,,,,,,,None,100.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+546,147.39000,147.99000,Analogue,High,Add,N4SER,,,,,,,,,,,,None,100.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+547,442.47500,447.47500,Analogue,High,Add,Comcast To,,,,,,,,,,,,None,100.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+548,145.34000,144.74000,Analogue,High,Add,N4TDX,,,,,,,,,,,,None,156.7,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+549,444.62500,449.62500,Analogue,High,Add,WC4PEM,,,,,,,,,,,,None,127.3,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+550,443.55000,448.55000,Analogue,High,Add,WC4EM,,,,,,,,,,,,None,100.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+551,146.73000,146.13000,Analogue,High,Add,Comcast To,,,,,,,,,,,,None,100.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+552,145.15000,144.55000,Analogue,High,Add,AG4CQ,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+553,146.86500,146.26500,Analogue,High,Add,W4PSR,,,,,,,,,,,,None,127.3,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+554,147.37500,147.97500,Analogue,High,Add,W4CLL,,,,,,,,,,,,None,127.3,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+555,442.97500,447.97500,Analogue,High,Add,W4CLL,,,,,,,,,,,,None,100.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+556,145.27000,144.67000,Analogue,High,Add,WP3BC,,,,,,,,,,,,None,127.3,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+557,146.65500,146.05500,Analogue,High,Add,N4KEG,,,,,,,,,,,,None,127.3,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+558,444.66250,449.66250,Analogue,High,Add,KD4EFM,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+559,147.22500,147.82500,Analogue,High,Add,Community ,,,,,,,,,,,,None,146.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+560,145.45000,144.85000,Analogue,High,Add,Sun Towers,,,,,,,,,,,,None,162.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+561,442.45000,447.45000,Analogue,High,Add,Sun Towers,,,,,,,,,,,,None,162.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+562,147.26250,147.86250,Analogue,High,Add,Kings Poin,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+563,443.25000,448.25000,Analogue,High,Add,Community ,,,,,,,,,,,,None,146.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+564,441.90000,446.90000,Analogue,High,Add,N4TDX,,,,,,,,,,,,None,156.7,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+565,439.42000,439.42000,Analogue,High,Add,KA3ZAI,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+566,444.92500,449.92500,Analogue,High,Add,Vehicle As,,,,,,,,,,,,None,131.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+567,443.40000,448.40000,Analogue,High,Add,Orlando In,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+568,147.19500,147.79500,Analogue,High,Add,KF4MBN,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+569,442.12500,447.12500,Analogue,High,Add,KF4MBN,,,,,,,,,,,,None,100.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+570,443.22500,448.22500,Analogue,High,Add,KF4MBN,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+571,224.62000,223.02000,Analogue,High,Add,K4CVL,,,,,,,,,,,,None,100.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+572,146.82000,146.22000,Analogue,High,Add,K4GG,,,,,,,,,,,,None,100.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+573,444.27500,449.27500,Analogue,High,Add,K4MPX,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+574,444.87500,449.87500,Analogue,High,Add,Mixons Fru,,,,,,,,,,,,None,82.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+575,443.52500,448.52500,Analogue,High,Add,Orlando In,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+576,442.50000,447.50000,Analogue,High,Add,Walt Disne,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+577,443.77500,448.77500,Analogue,High,Add,W4CLL,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+578,442.02500,447.02500,Analogue,High,Add,W4CLL,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+579,146.97000,146.37000,Analogue,High,Add,Titusville,,,,,,,,,,,,None,107.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+580,147.07500,147.67500,Analogue,High,Add,K4EOC,,,,,,,,,,,,None,107.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+581,444.75000,449.75000,Analogue,High,Add,The Great ,,,,,,,,,,,,None,156.7,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+582,444.12500,449.12500,Analogue,High,Add,Orange Cou,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+583,442.08750,447.08750,Analogue,High,Add,Boyette,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+584,145.23000,144.63000,Analogue,High,Add,K4FL,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+585,442.62500,447.62500,Analogue,High,Add,K4FL,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+586,443.90000,448.90000,Analogue,High,Add,Socrum Loo,,,,,,,,,,,,None,127.3,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+587,147.16500,147.76500,Analogue,High,Add,K4TN,,,,,,,,,,,,None,136.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+588,146.61000,146.01000,Analogue,High,Add,W4HSO,,,,,,,,,,,,None,141.3,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+589,443.67500,448.67500,Analogue,High,Add,W4RNT,,,,,,,,,,,,None,146.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+590,145.15000,144.55000,Analogue,High,Add,WPOZ FM Ra,,,,,,,,,,,,None,123.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+591,146.77500,146.17500,Analogue,High,Add,K4KSC,,,,,,,,,,,,None,100.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+592,441.50000,446.50000,Analogue,High,Add,N4TDX,,,,,,,,,,,,None,156.7,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+593,442.07500,447.07500,Analogue,High,Add,W4LOV,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+594,147.12000,147.72000,Analogue,High,Add,KR4KZ,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+595,443.97500,448.97500,Analogue,High,Add,KR4KZ,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+596,442.25000,447.25000,Analogue,High,Add,KD4Z,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+597,442.03750,447.03750,Analogue,High,Add,KJ4OVA,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+598,443.85000,448.85000,Analogue,High,Add,N4ATS,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+599,443.05000,448.05000,Analogue,High,Add,W4MCO,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+600,444.80000,449.80000,Analogue,High,Add,WA2UPK,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+601,145.13000,144.53000,Analogue,High,Add,AC0Y,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+602,145.45000,144.85000,Analogue,High,Add,N4LRX,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+603,147.06000,147.66000,Analogue,High,Add,WD4MRR,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+604,443.55000,448.55000,Analogue,High,Add,Downtown,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+605,443.37500,448.37500,Analogue,High,Add,University,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+606,147.16500,147.76500,Analogue,High,Add,N1FL,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+607,146.79000,146.19000,Analogue,High,Add,BCI Commun,,,,,,,,,,,,None,146.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+608,442.52500,447.52500,Analogue,High,Add,W4MCO,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+609,442.95000,447.95000,Analogue,High,Add,WD4DSV,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+610,224.46000,222.86000,Analogue,High,Add,Orange Cou,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+611,145.39000,144.79000,Analogue,High,Add,KA9RIX,,,,,,,,,,,,None,141.3,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+612,440.10000,445.10000,Analogue,High,Add,Downtown,,,,,,,,,,,,None,162.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+613,443.52500,448.52500,Analogue,High,Add,Downtown,,,,,,,,,,,,None,146.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+614,444.32500,449.32500,Analogue,High,Add,WA6KDW,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+615,147.34500,147.94500,Analogue,High,Add,Near Tampa,,,,,,,,,,,,None,146.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+616,146.94000,146.34000,Analogue,High,Add,NI4M,,,,,,,,,,,,None,146.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+617,444.52500,449.52500,Analogue,High,Add,Rocky Poin,,,,,,,,,,,,None,141.3,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+618,444.60000,449.60000,Analogue,High,Add,W4EFK,,,,,,,,,,,,None,88.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+619,442.72500,447.72500,Analogue,High,Add,W4RNT,,,,,,,,,,,,None,146.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+620,444.25000,449.25000,Analogue,High,Add,W4RNT,,,,,,,,,,,,None,146.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+621,224.28000,222.68000,Analogue,High,Add,Downtown,,,,,,,,,,,,None,146.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+622,444.22500,449.22500,Analogue,High,Add,Regions Bu,,,,,,,,,,,,None,146.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+623,224.74000,223.14000,Analogue,High,Add,Old County,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+624,443.76250,448.76250,Analogue,High,Add,KJ4SHL,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+625,145.31000,144.71000,Analogue,High,Add,N4AAC,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+626,442.90000,447.90000,Analogue,High,Add,N4AAC,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+627,147.10500,147.70500,Analogue,High,Add,Hillsborou,,,,,,,,,,,,None,146.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+628,145.25000,144.65000,Analogue,High,Add,WB4PYL,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+629,444.02500,449.02500,Analogue,High,Add,North East,,,,,,,,,,,,None,146.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+630,147.06000,147.66000,Analogue,High,Add,Pinellas P,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+631,444.47500,449.47500,Analogue,High,Add,WA4AKH,,,,,,,,,,,,None,146.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+632,224.66000,223.06000,Analogue,High,Add,WA4AKH,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+633,147.09000,147.69000,Analogue,High,Add,N1FL,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+634,147.28500,147.88500,Analogue,High,Add,N4EH,,,,,,,,,,,,None,107.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+635,442.75000,447.75000,Analogue,High,Add,N1FL,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+636,442.97500,447.97500,Analogue,High,Add,N4EH,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+637,146.91000,146.31000,Analogue,High,Add,W1PB,,,,,,,,,,,,None,146.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+638,443.00000,448.00000,Analogue,High,Add,USF,,,,,,,,,,,,None,146.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+639,146.86500,146.26500,Analogue,High,Add,W3YT,,,,,,,,,,,,None,123.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+640,147.18000,147.78000,Analogue,High,Add,KD4MBN,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+641,442.45000,447.45000,Analogue,High,Add,KG4RPH,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+642,442.60000,447.60000,Analogue,High,Add,South Lake,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+643,147.22500,147.85500,Analogue,High,Add,W4ALR,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+644,145.29000,144.69000,Analogue,High,Add,K4EX,,,,,,,,,,,,None,146.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+645,147.34500,147.94500,Analogue,High,Add,KD4MBN,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+646,443.35000,448.35000,Analogue,High,Add,K6DEG,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+647,147.57000,147.57000,Analogue,High,Add,Tampa Nort,,,,,,,,,,,,None,146.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+648,443.75000,448.75000,Analogue,High,Add,Pasco Pasc,,,,,,,,,,,,None,146.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+649,443.05000,448.05000,Analogue,High,Add,WD0DIA,,,,,,,,,,,,None,141.3,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+650,444.40000,449.40000,Analogue,High,Add,KA4CNP,,,,,,,,,,,,None,192.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+651,224.22000,222.62000,Analogue,High,Add,KO4CR,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+652,442.15000,447.15000,Analogue,High,Add,N4PK,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+653,146.97000,146.37000,Analogue,High,Add,K4JMH,,,,,,,,,,,,None,146.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+654,442.92500,447.92500,Analogue,High,Add,KJ4RUS,,,,,,,,,,,,None,146.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+655,145.17000,144.57000,Analogue,High,Add,W4ACS,,,,,,,,,,,,None,156.7,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+656,443.40000,448.40000,Analogue,High,Add,W4ACS,,,,,,,,,,,,None,156.7,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+657,147.03000,147.63000,Analogue,High,Add,WD4SCD,,,,,,,,,,,,None,156.7,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+658,442.76250,447.76250,Analogue,High,Add,KI4SWY,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+659,446.15000,446.15000,Analogue,High,Add,Cross stre,,,,,,,,,,,,88.5,88.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+660,147.12000,147.72000,Analogue,High,Add,W4AFC,,,,,,,,,,,,None,100.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+661,145.23000,144.63000,Analogue,High,Add,K4LK,,,,,,,,,,,,None,146.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+662,444.15000,449.15000,Analogue,High,Add,K4JMH,,,,,,,,,,,,None,146.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+663,444.45000,449.45000,Analogue,High,Add,K4JMH,,,,,,,,,,,,None,146.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+664,146.70000,146.10000,Analogue,High,Add,KE4EMC,,,,,,,,,,,,None,146.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+665,444.97500,449.97500,Analogue,High,Add,KE4EMC,,,,,,,,,,,,None,100.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+666,147.04500,147.64500,Analogue,High,Add,KW4LCB,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+667,147.25500,147.85500,Analogue,High,Add,N4FLA,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+668,147.39000,147.99000,Analogue,High,Add,K4AUS,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+669,146.89500,146.29500,Analogue,High,Add,W4ALR,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+670,444.87500,449.87500,Analogue,High,Add,N4ZSN,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+671,145.49000,144.89000,Analogue,High,Add,KI4DYE,,,,,,,,,,,,None,123.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+672,145.15000,144.55000,Analogue,High,Add,KP4PC,,,,,,,,,,,,None,146.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+673,443.45000,448.45000,Analogue,High,Add,NI4CE,,,,,,,,,,,,None,100.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+674,147.00000,147.60000,Analogue,High,Add,K4FC,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+675,444.80000,449.80000,Analogue,High,Add,K4HEK,,,,,,,,,,,,None,88.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+676,147.31500,147.91500,Analogue,High,Add,Hugh Ash M,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+677,442.65000,447.65000,Analogue,High,Add,KG4YZY,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+678,224.80000,223.20000,Analogue,High,Add,WD8U,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+679,146.71500,146.11500,Analogue,High,Add,K4BKV,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+680,442.12500,447.12500,Analogue,High,Add,K4BKV,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+681,444.82500,449.82500,Analogue,High,Add,,,,,,,,,,,,,None,146.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+682,146.80500,146.20500,Analogue,High,Add,KF4IXU,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+683,146.76000,146.16000,Analogue,High,Add,KC4MTS,,,,,,,,,,,,None,123.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+684,443.82500,448.82500,Analogue,High,Add,W4RPT,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+685,224.98000,223.38000,Analogue,High,Add,WA1UTQ,,,,,,,,,,,,None,91.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+686,147.24000,147.84000,Analogue,High,Add,Vousia Cou,,,,,,,,,,,,None,123.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+687,145.21000,144.61000,Analogue,High,Add,K4LFK,,,,,,,,,,,,None,110.9,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+688,147.47000,147.47000,Analogue,High,Add,KK4ONE,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+689,444.85000,449.85000,Analogue,High,Add,W4TAM,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+690,147.04500,147.64500,Analogue,High,Add,Weeki Wach,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+691,146.85000,146.25000,Analogue,High,Add,K4LAK,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+692,147.37500,147.97500,Analogue,High,Add,N4ZKF,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+693,223.85000,222.25000,Analogue,High,Add,KI4RF,,,,,,,,,,,,None,131.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+694,146.65500,146.05500,Analogue,High,Add,KI4RF,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+695,444.25000,449.25000,Analogue,High,Add,WA1UTQ,,,,,,,,,,,,None,110.9,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+696,146.67000,146.07000,Analogue,High,Add,K4LFK,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+697,145.11000,144.51000,Analogue,High,Add,K4VRC,,,,,,,,,,,,None,107.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+698,443.15000,448.15000,Analogue,High,Add,K4VRC,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+699,224.90000,223.30000,Analogue,High,Add,W2TR,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+700,443.72500,448.72500,Analogue,High,Add,K1EWE,,,,,,,,,,,,None,123.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+701,145.27000,144.67000,Analogue,High,Add,KA2AYR,,,,,,,,,,,,None,156.7,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+702,442.65000,447.65000,Analogue,High,Add,KA2AYR,,,,,,,,,,,,None,127.3,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+703,443.82500,448.82500,Analogue,High,Add,KE4NZG,,,,,,,,,,,,None,118.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+704,147.27000,147.87000,Analogue,High,Add,N4GOA,,,,,,,,,,,,None,127.3,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+705,443.87500,448.87500,Analogue,High,Add,N4GOA,,,,,,,,,,,,None,127.3,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+706,444.15000,449.15000,Analogue,High,Add,Sugarmill,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+707,443.40000,448.40000,Analogue,High,Add,Sugarmill,,,,,,,,,,,,None,114.8,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+708,146.95500,146.35500,Analogue,High,Add,W1XJ,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+709,224.68000,223.08000,Analogue,High,Add,US 19 HWY ,,,,,,,,,,,,None,141.3,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+710,145.33000,144.73000,Analogue,High,Add,Marion Cou,,,,,,,,,,,,None,123.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+711,224.02000,222.42000,Analogue,High,Add,KB4JDE,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+712,444.00000,449.00000,Analogue,High,Add,KB4JDE,,,,,,,,,,,,None,123.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+713,145.43000,144.83000,Analogue,High,Add,KD4GME,,,,,,,,,,,,None,141.3,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+714,145.27000,144.67000,Analogue,High,Add,MRMC,,,,,,,,,,,,None,123.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+715,145.19000,144.59000,Analogue,High,Add,KJ4UOP,,,,,,,,,,,,None,127.3,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+716,146.61000,146.01000,Analogue,High,Add,K4GSO,,,,,,,,,,,,None,123.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+717,442.77500,447.77500,Analogue,High,Add,Ocala/Anth,,,,,,,,,,,,None,123.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+718,146.74500,146.14500,Analogue,High,Add,KD4QOF,,,,,,,,,,,,None,123.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+719,147.36000,147.96000,Analogue,High,Add,KI4LOB,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+720,444.32500,449.32500,Analogue,High,Add,KA2MBE,,,,,,,,,,,,None,123.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+721,146.97000,146.37000,Analogue,High,Add,KA4WJA,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+722,224.10000,222.50000,Analogue,High,Add,KA4WJA,,,,,,,,,,,,None,103.5,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+723,146.71500,146.11500,Analogue,High,Add,Advent Hos,,,,,,,,,,,,None,123.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+724,443.15000,448.15000,Analogue,High,Add,Marineland,,,,,,,,,,,,None,107.2,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+725,145.47000,144.87000,Analogue,High,Add,KG4IDD,,,,,,,,,,,,None,123.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+726,147.07500,147.67500,Analogue,High,Add,W4FPC,,,,,,,,,,,,None,123.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+727,147.16500,147.76500,Analogue,High,Add,N4STP,,,,,,,,,,,,None,123.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+728,444.37500,449.37500,Analogue,High,Add,N4STP,,,,,,,,,,,,None,123.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+729,147.06000,147.66000,Analogue,High,Add,KF4CWI,,,,,,,,,,,,None,123.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+730,147.10500,147.70500,Analogue,High,Add,K3YAN,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+731,145.13000,144.53000,Analogue,High,Add,WB4EN,,,,,,,,,,,,None,None,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+732,224.66000,223.06000,Analogue,High,Add,W4IJJ,,,,,,,,,,,,None,156.7,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+733,147.31500,147.91500,Analogue,High,Add,Dames Poin,,,,,,,,,,,,None,127.3,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+734,444.07500,449.07500,Analogue,High,Add,AB4GE,,,,,,,,,,,,None,100.0,Wide,Allow TX,Off,55Hz,Off,Normal,000000000000000000000000,,,FM,R+T
+735,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+736,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+737,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+738,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+739,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+740,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+741,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+742,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+743,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+744,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+745,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+746,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+747,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+748,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+749,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+750,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+751,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+752,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+753,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+754,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+755,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+756,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+757,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+758,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+759,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+760,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+761,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+762,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+763,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+764,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+765,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+766,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+767,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+768,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+769,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+770,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+771,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+772,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+773,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+774,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+775,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+776,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+777,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+778,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+779,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+780,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+781,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+782,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+783,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+784,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+785,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+786,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+787,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+788,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+789,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+790,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+791,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+792,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+793,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+794,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+795,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+796,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+797,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+798,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+799,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+800,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+801,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+802,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+803,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+804,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+805,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+806,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+807,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+808,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+809,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+810,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+811,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+812,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+813,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+814,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+815,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+816,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+817,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+818,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+819,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+820,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+821,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+822,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+823,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+824,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+825,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+826,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+827,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+828,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+829,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+830,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+831,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+832,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+833,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+834,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+835,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+836,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+837,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+838,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+839,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+840,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+841,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+842,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+843,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+844,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+845,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+846,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+847,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+848,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+849,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+850,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+851,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+852,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+853,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+854,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+855,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+856,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+857,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+858,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+859,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+860,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+861,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+862,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+863,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+864,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+865,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+866,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+867,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+868,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+869,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+870,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+871,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+872,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+873,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+874,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+875,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+876,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+877,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+878,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+879,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+880,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+881,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+882,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+883,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+884,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+885,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+886,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+887,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+888,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+889,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+890,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+891,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+892,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+893,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+894,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+895,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+896,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+897,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+898,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+899,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+900,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+901,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+902,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+903,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+904,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+905,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+906,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+907,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+908,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+909,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+910,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+911,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+912,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+913,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+914,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+915,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+916,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+917,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+918,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+919,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+920,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+921,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+922,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+923,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+924,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+925,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+926,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+927,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+928,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+929,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+930,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+931,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+932,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+933,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+934,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+935,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+936,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+937,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+938,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+939,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+940,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+941,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+942,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+943,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+944,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+945,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+946,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+947,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+948,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+949,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+950,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+951,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+952,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+953,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+954,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+955,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+956,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+957,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+958,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+959,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+960,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+961,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+962,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+963,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+964,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+965,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+966,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+967,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+968,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+969,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+970,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+971,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+972,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+973,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+974,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+975,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+976,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+977,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+978,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+979,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+980,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+981,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+982,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+983,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+984,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+985,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+986,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+987,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+988,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+989,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+990,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+991,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+992,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+993,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+994,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+995,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+996,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+997,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+998,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+999,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1000,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1001,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1002,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1003,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1004,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1005,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1006,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1007,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1008,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1009,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1010,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1011,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1012,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1013,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1014,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1015,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1016,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1017,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1018,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1019,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1020,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1021,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1022,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1023,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1024,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
