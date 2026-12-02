@@ -5,6 +5,15 @@ A map of Florida ham radio repeaters, plus ready-to-load CHIRP channel files for
 **Live map:** https://isazcode.github.io/family-radio/
 **Downloads:** https://isazcode.github.io/family-radio/#downloads
 
+## What the map does
+
+- **Tap a repeater:** frequency, offset, tone, channel number in each file, and its **Reach**: handheld range (solid circle), car/rooftop range (dashed), and every repeater it's linked to (SARnet links show statewide).
+- **Tap a family pin:** what that radio can reach, and the best way to talk to each family member (direct, shared repeater, or SARnet).
+- **Weather:** blue squares are NOAA Weather Radio transmitters. Type a city or county in the search box (e.g. "Fort Lauderdale", "Orange Park", "Clay") to see its weather channels, best first, with the channel number on each family radio and the county SAME code.
+- **Buttons:** South FL / Jacksonville / All Florida views; **Reach** and **Weather** turn those layers on and off.
+
+Ranges are estimates. Terrain, buildings, antenna and power change real-world range.
+
 ## Which file do I need?
 
 | Area | Radio | File | Channels |
