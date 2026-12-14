@@ -18,14 +18,19 @@ Ranges are estimates. Terrain, buildings, antenna and power change real-world ra
 
 | Area | Radio | File | Channels |
 |---|---|---|---|
-| South Florida | UV-5R and other 128-channel radios | [SouthFL_UV-5R_126ch.csv](files/SouthFL_UV-5R_126ch.csv) | 126 |
+| South Florida | UV-5R and other 128-channel radios | [SouthFL_UV-5R_126ch.csv](files/SouthFL_UV-5R_126ch.csv) · [Setup guide](files/UV5R_Setup_Guide.pdf) · [Cheat sheet](files/UV5R_Cheat_Sheet.pdf) | 126 |
 | South Florida | UV-17R and other large-memory radios | [SouthFL_Full_706ch.csv](files/SouthFL_Full_706ch.csv) | 706 |
 | South Florida | UV-9G (GMRS) | [UV-9G_GMRS_117ch.csv](files/UV-9G_GMRS_117ch.csv) | 117 |
-| Jacksonville | UV-5R and other 128-channel radios | [Jacksonville_UV-5R_108ch.csv](files/Jacksonville_UV-5R_108ch.csv) | 108 |
+| Jacksonville | UV-5R and other 128-channel radios | [Jacksonville_UV-5R_108ch.csv](files/Jacksonville_UV-5R_108ch.csv) · [Setup guide](files/UV5R_Setup_Guide.pdf) · [Cheat sheet](files/UV5R_Cheat_Sheet.pdf) | 108 |
 | Jacksonville | UV-17R and other large-memory radios | [Jacksonville_Full_754ch.csv](files/Jacksonville_Full_754ch.csv) | 754 |
 | All Florida | UV-98 Plus / Radtel RT-880G (RT-880 software, not CHIRP) | [UV98_Florida_Channels.csv](files/UV98_Florida_Channels.csv) · [Setup guide](files/UV98_Setup_Guide.pdf) | 734 |
 
 The model name is on the label under the radio's battery.
+
+## UV-5R guides
+
+- [UV-5R Setup Guide](files/UV5R_Setup_Guide.pdf): CHIRP programming step by step, menu settings, family channels, daily use, troubleshooting.
+- [UV-5R Cheat Sheet](files/UV5R_Cheat_Sheet.pdf): fold-in-half card to keep with the radio. Page 1 South Florida, page 2 Jacksonville.
 
 ## How to load a file
 
